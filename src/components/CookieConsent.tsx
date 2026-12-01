@@ -7,31 +7,27 @@ const ConsentMessage: React.FC = () => (
   </p>
 );
 
-interface Props {
-  readonly showWarning: boolean;
-}
-
 const cookieName = "accepted-cookies";
 
 const CookieConsent: React.FC = () => {
-  const [state] = React.useState<Props>(() => {
+  const [showWarning] = React.useState(() => {
     if (typeof document === "undefined") {
-      return { showWarning: false };
+      return false;
     }
 
     const hasCookie =
       document.cookie
         .split(";")
         .filter(item => item.indexOf(`${cookieName}=`) >= 0).length > 0;
-    return { showWarning: !hasCookie };
+    return !hasCookie;
   });
   React.useEffect(() => {
-    if (typeof document !== "undefined" && state.showWarning) {
+    if (typeof document !== "undefined" && showWarning) {
       // eslint-disable-next-line functional/immutable-data
       document.cookie = `${cookieName}=1`;
     }
-  }, [state.showWarning]);
-  return state.showWarning ? <ConsentMessage /> : null;
+  }, [showWarning]);
+  return showWarning ? <ConsentMessage /> : null;
 };
 
 export default CookieConsent;
