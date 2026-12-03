@@ -19,6 +19,7 @@
   "exclude": ["node_modules", "**/node_modules/*"],
   "include": [
     "./src/**/*",
+    "./gatsby-browser.ts",
     "./gatsby-node.ts",
     "./gatsby-config.ts",
     "./plugins/**/*"
