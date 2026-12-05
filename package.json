@@ -37,12 +37,12 @@
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.10.0",
     "eslint-config-preact": "2.0.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-functional": "^10.0.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-react": "^7.8.2",
     "eslint-plugin-react-hooks": "^7.0.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "keywords": [
