@@ -5,12 +5,42 @@ import reactHooks from "eslint-plugin-react-hooks";
 import prettier from "eslint-plugin-prettier";
 import functional from "eslint-plugin-functional";
 import eslintConfigPrettier from "eslint-config-prettier";
+import graphqlPlugin from "@graphql-eslint/eslint-plugin";
 import globals from "globals";
 import { fixupPluginRules } from "@eslint/compat";
 
 export default [
   {
     ignores: ["node_modules/**", "public/**", ".cache/**", "dist/**"],
+  },
+  {
+    files: ["**/*.{js,jsx,ts,tsx}"],
+    processor: graphqlPlugin.processor,
+  },
+  {
+    files: ["**/*.graphql"],
+    languageOptions: {
+      parser: graphqlPlugin.parser,
+    },
+    plugins: {
+      "@graphql-eslint": graphqlPlugin,
+    },
+    rules: {
+      "@graphql-eslint/naming-convention": [
+        "error",
+        {
+          OperationDefinition: {
+            style: "PascalCase",
+          },
+          FragmentDefinition: {
+            style: "PascalCase",
+          },
+        },
+      ],
+      "@graphql-eslint/no-anonymous-operations": "error",
+      "@graphql-eslint/no-duplicate-fields": "error",
+      "@graphql-eslint/unique-input-field-names": "error",
+    },
   },
   {
     files: ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx"],
