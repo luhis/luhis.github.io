@@ -21,9 +21,8 @@
     "gatsby-source-filesystem": "5.16.0",
     "gatsby-transformer-remark": "6.16.0",
     "gatsby-transformer-sharp": "5.16.0",
-    "gh-pages": "6.3.0",
     "preact": "11.2.0",
-    "preact-render-to-string": "6.8.3",
+    "preact-render-to-string": "6.8.4",
     "prismjs": "1.30.0",
     "react": "19.3.1",
     "react-bulma-components": "4.1.0",
@@ -32,24 +31,27 @@
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@graphql-eslint/eslint-plugin": "5.0.0",
-    "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/eslint-plugin": "8.76.0",
+    "@typescript-eslint/parser": "8.76.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.10.0",
     "eslint-config-preact": "2.0.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-functional": "^10.0.0",
+    "eslint-plugin-gatsby": "^1.0.2",
+    "eslint-plugin-import-x": "^4.20.2",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-react": "^7.8.2",
     "eslint-plugin-react-hooks": "^7.0.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "keywords": [
     "gatsby"
   ],
   "resolutions": {
-    "lmdb": "3.5.11"
+    "lmdb": "3.5.12"
   },
   "license": "MIT",
   "scripts": {
@@ -60,9 +62,8 @@
     "serve": "gatsby serve",
     "clean": "gatsby clean",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1",
-    "deploy": "gatsby build && gh-pages -d public -b built-pages",
-    "lint": "eslint src/**/*.{js,jsx,ts,tsx}",
-    "lint:fix": "eslint src/**/*.{js,jsx,ts,tsx} --cache --cache-location .eslintcache --fix",
+    "lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\" \"gatsby*.ts\"",
+    "lint:fix": "eslint \"src/**/*.{js,jsx,ts,tsx}\" \"gatsby*.ts\" --cache --cache-location .eslintcache --fix",
     "type-check": "tsc --noEmit"
   },
   "repository": {
