@@ -21,7 +21,7 @@
     "gatsby-source-filesystem": "5.16.0",
     "gatsby-transformer-remark": "6.16.0",
     "gatsby-transformer-sharp": "5.16.0",
-    "preact": "11.2.0",
+    "preact": "11.3.0",
     "preact-render-to-string": "6.8.4",
     "prismjs": "1.30.0",
     "react": "19.3.1",
