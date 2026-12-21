@@ -10479,10 +10479,10 @@ preact-render-to-string@6.8.4:
   resolved "https://registry.yarnpkg.com/preact-render-to-string/-/preact-render-to-string-6.8.4.tgz#61e2e158247ebef0bb1f8c0b8017c3658e0a1787"
   integrity sha512-OsrJuD6MuGhgmrwdqjPU4iJaCLcgLLz9XUBVZmrjzqTgdLZ1dzlCOue+i2L4Tv9gSSw9rhTff5Zgu5lTfP4iZA==
 
-preact@11.2.0:
-  version "11.2.0"
-  resolved "https://registry.yarnpkg.com/preact/-/preact-11.2.0.tgz#8667ca0531eb0efa529208892321313d8d3fc8d4"
-  integrity sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg==
+preact@11.3.0:
+  version "11.3.0"
+  resolved "https://registry.yarnpkg.com/preact/-/preact-11.3.0.tgz#0a982a666d5db68e0ab3ed93bdd53e9ddd18d996"
+  integrity sha512-wVrk8JgYg6prRFvdGssPI+ZDFNKc5sAlihtovQ/9ZiLYgqctQMGCzlXuPUeYuAO7WwjTPLhvsrD+xMrHZqdKfg==
 
 prebuild-install@^7.1.1:
   version "7.1.1"
