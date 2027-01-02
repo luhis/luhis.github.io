@@ -1416,10 +1416,10 @@
     "@parcel/plugin" "2.8.3"
     gatsby-core-utils "^4.16.1"
 
-"@gatsbyjs/reach-router@^2.0.1":
-  version "2.0.1"
-  resolved "https://registry.npmjs.org/@gatsbyjs/reach-router/-/reach-router-2.0.1.tgz"
-  integrity sha512-gmSZniS9/phwgEgpFARMpNg21PkYDZEpfgEzvkgpE/iku4uvXqCrxr86fXbTpI9mkrhKS1SCTYmLGe60VdHcdQ==
+"@gatsbyjs/reach-router@^2.0.2":
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/@gatsbyjs/reach-router/-/reach-router-2.0.2.tgz#9ec04cfe9a8f84a660b30347757ad34f369a0488"
+  integrity sha512-37awh/Q5MaSMdPYat9Ko7vgmkj0lI79DXFkTng98Sb3vRVe7yJ4eXdAqHZdA1iJz6uHlF4iWEaYEYnWiyqZr9w==
   dependencies:
     invariant "^2.2.4"
     prop-types "^15.8.1"
@@ -7006,20 +7006,20 @@ gatsby-transformer-sharp@5.16.1:
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-worker@^2.16.1:
-  version "2.16.1"
-  resolved "https://registry.yarnpkg.com/gatsby-worker/-/gatsby-worker-2.16.1.tgz#d8935a168b0acaeded004d0caa40fb4dc78c9c81"
-  integrity sha512-A6aSo8EBBKTKU1JuxZqBvy7ZM5ybF1Qi2SCIbgJCgzU4C+DApOX1Y0TIxcOkEjUga+83BJ6Rrda9BYu6mxm/rg==
+gatsby-worker@^2.16.2:
+  version "2.16.2"
+  resolved "https://registry.yarnpkg.com/gatsby-worker/-/gatsby-worker-2.16.2.tgz#e5f93dc0c97e4ba794675a56be53b7338aa85437"
+  integrity sha512-uf8zTpXsyXpQe1FdSZwivZKY81J9Uo0WkrscYWv3VEjoT3eDQOZQ8gFnXEoJECTWHXZHx5X6jrC0ZxLY8D15yQ==
   dependencies:
     "@babel/core" "^7.20.12"
     "@babel/runtime" "^7.20.13"
     fs-extra "^11.2.0"
     signal-exit "^3.0.7"
 
-gatsby@5.16.2:
-  version "5.16.2"
-  resolved "https://registry.yarnpkg.com/gatsby/-/gatsby-5.16.2.tgz#790293afe7fdbdc2b194623fdd2c7830bc462f5f"
-  integrity sha512-8+1Hpz9OFsaR9gXpBr3EhpPpiGKuhbCmb4NZnUpgQjt/cqfD1xckfs41PB+beKdpHLO0jm5UEPkTAk0q45rjaQ==
+gatsby@5.16.5:
+  version "5.16.5"
+  resolved "https://registry.yarnpkg.com/gatsby/-/gatsby-5.16.5.tgz#ad978ee83ff125008a9838fb2b2239b21d10bd62"
+  integrity sha512-IRKrZJp5uPNjfBunrhnbh4EVNoYtXKbOtjc3hUKtIRUejxNyKIgL8x/H6zqsjONY36THcwD1nzriFtxzfx7xNQ==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/core" "^7.20.12"
@@ -7031,7 +7031,7 @@ gatsby@5.16.2:
     "@babel/types" "^7.20.7"
     "@builder.io/partytown" "^0.7.5"
     "@expo/devcert" "^1.2.0"
-    "@gatsbyjs/reach-router" "^2.0.1"
+    "@gatsbyjs/reach-router" "^2.0.2"
     "@gatsbyjs/webpack-hot-middleware" "^2.25.3"
     "@graphql-codegen/add" "^3.2.3"
     "@graphql-codegen/core" "^2.6.8"
@@ -7114,7 +7114,7 @@ gatsby@5.16.2:
     gatsby-plugin-utils "^4.16.1"
     gatsby-react-router-scroll "^6.16.1"
     gatsby-script "^2.16.1"
-    gatsby-worker "^2.16.1"
+    gatsby-worker "^2.16.2"
     glob "^7.2.3"
     globby "^11.1.0"
     got "^11.8.6"
@@ -7178,7 +7178,7 @@ gatsby@5.16.2:
     "true-case-path" "^2.2.1"
     type-of "^2.0.1"
     url-loader "^4.1.1"
-    uuid "^8.3.2"
+    uuid "^11.0.0"
     webpack "~5.98.0"
     webpack-dev-middleware "^5.3.4"
     webpack-merge "^5.9.0"
@@ -12610,10 +12610,10 @@ utils-merge@1.0.1:
   resolved "https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz"
   integrity sha1-n5VxD1CiZ5R7LMwSR0HBAoQn5xM=
 
-uuid@^8.3.2:
-  version "8.3.2"
-  resolved "https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz"
-  integrity sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==
+uuid@^11.0.0:
+  version "11.1.1"
+  resolved "https://registry.yarnpkg.com/uuid/-/uuid-11.1.1.tgz#f6d81d2e1c65d00762e5e29b16c5d2d995e208ad"
+  integrity sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==
 
 v8-compile-cache@^2.0.3:
   version "2.1.1"
